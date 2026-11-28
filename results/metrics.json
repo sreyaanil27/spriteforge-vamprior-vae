@@ -1,0 +1,48 @@
+{
+  "config": {
+    "n_per_class": 1500,
+    "epochs": 45,
+    "warmup": 10,
+    "latent": 32,
+    "n_pseudo": 100,
+    "batch": 128,
+    "clf_epochs": 10,
+    "fid": true
+  },
+  "seed": 0,
+  "classifier_test_acc": 1.0,
+  "item_types": [
+    "gem",
+    "potion",
+    "coin",
+    "key",
+    "shield",
+    "heart"
+  ],
+  "metrics": {
+    "baseline": {
+      "test_nll_nats": 506.38,
+      "frechet_sprite_distance": 135.065,
+      "hole_rate": 0.076,
+      "sample_confidence": 0.9409,
+      "mode_coverage": 0.9871,
+      "prior_gap_mmd_latent": 0.0019,
+      "fid_inception": 92.65,
+      "val_elbo_final": -480.11,
+      "train_time_s": 332.1,
+      "params": 530435
+    },
+    "vampprior": {
+      "test_nll_nats": 502.06,
+      "frechet_sprite_distance": 54.119,
+      "hole_rate": 0.0,
+      "sample_confidence": 1.0,
+      "mode_coverage": 0.9662,
+      "prior_gap_mmd_latent": 0.006,
+      "fid_inception": 25.04,
+      "val_elbo_final": -475.76,
+      "train_time_s": 530.0,
+      "params": 837635
+    }
+  }
+}
