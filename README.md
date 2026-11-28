@@ -1,4 +1,4 @@
-# 🎮 SpriteForge — Overcoming the Prior-Hole Problem in VAEs with a VampPrior
+# SpriteForge — Overcoming the Prior-Hole Problem in VAEs with a VampPrior
 
 **Generative AI — CAC project.** Pick one architecture, study it, take one of its
 limitations, fix it with a structural modification, benchmark the fix, and deploy
@@ -16,7 +16,7 @@ it to a real-world use-case.
 
 ---
 
-## 🏆 Headline result
+## Headline result
 
 Same encoder/decoder for both models — **only the prior differs**, so the gain is
 attributable to the fix alone.
@@ -52,7 +52,7 @@ clusters and places its prior right on them.
 
 ---
 
-## 📦 Project structure
+## Project structure
 
 ```
 spriteforge-vamprior-vae/
@@ -88,7 +88,7 @@ Maps directly onto the four assignment phases:
 
 ---
 
-## 🚀 Quickstart
+## Quickstart
 
 ```bash
 # 1. install
@@ -106,7 +106,7 @@ deterministically, so the whole project is reproducible offline on any machine.
 
 ---
 
-## 🔬 Method in one paragraph
+## Method in one paragraph
 
 A standard VAE's prior is fixed at `N(0, I)`, which cannot match a multimodal
 aggregated posterior `q(z) = (1/N) Σ q(z|xₙ)` — the root of the prior-hole
@@ -120,7 +120,7 @@ the comparison clean.
 
 ---
 
-## 📊 Metrics (why these)
+##  Metrics 
 
 - **Fréchet Sprite Distance (FSD)** — FID's formula computed in a frozen
   sprite-classifier's feature space instead of ImageNet-Inception's.
@@ -139,7 +139,7 @@ the comparison clean.
 
 ---
 
-## 📚 References
+## References
 
 - M. Tomczak, M. Welling. *VAE with a VampPrior.* AISTATS 2018.
 - D. P. Kingma, M. Welling. *Auto-Encoding Variational Bayes.* ICLR 2014.
