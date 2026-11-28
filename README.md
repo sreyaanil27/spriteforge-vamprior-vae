@@ -7,8 +7,7 @@ it to a real-world use-case.
 - **Architecture:** Variational Autoencoder (VAE)
 - **Bottleneck:** the **prior-hole problem** — the fixed `N(0, I)` prior doesn't
   match the aggregated posterior, so sampling lands in low-density "holes" and
-  decodes to muddy, between-class junk. (Deliberately *different* from the usual
-  posterior-collapse / blurry-reconstruction topics.)
+  decodes to muddy, between-class junk. 
 - **Fix:** replace the fixed prior with a **VampPrior** — a learned mixture of
   the posterior evaluated at `K` data-initialised pseudo-inputs
   (Tomczak & Welling, 2018).
